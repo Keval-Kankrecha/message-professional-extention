@@ -1,0 +1,29 @@
+#my-professional-btn {
+    position: absolute;
+    /* We will move this with JS */
+    z-index: 99999;
+    /* Sit on top of everything */
+    display: none;
+    /* Hidden until an input is focused */
+
+    /* Visual Styling */
+    background: linear-gradient(90deg, #6200ea, #7c4dff);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 6px 12px;
+    font-size: 12px;
+    font-weight: bold;
+    font-family: sans-serif;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: opacity 0.2s;
+
+    /* Prevent the button itself from stealing focus completely */
+    user-select: none;
+}
+
+#my-professional-btn:hover {
+    background: linear-gradient(90deg, #3700b3, #651fff);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
